@@ -2,23 +2,23 @@
 class SitemillsCli < Formula
   desc "Build, deploy, and manage SiteMills apps from the command-line"
   homepage "https://github.com/SiteMills/sitemills-cli"
-  version "1.0.38"
+  version "1.0.39"
 
   on_macos do
     on_intel do
-      url "https://github.com/SiteMills/sitemills-cli/releases/download/v1.0.38/sitemills-macos"
-      sha256 "1dfcaed5a0fc8d9e9b0a8827320a2788d0e6c1329fa168c2b2a8e7695e7ca223"
+      url "https://github.com/SiteMills/sitemills-cli/releases/download/v1.0.39/sitemills-macos"
+      sha256 "0ce8fc35359f94cd6b7420977518a96e3f1e776eaaeb9cd9ae1ef9471ec65912"
     end
     on_arm do
-      url "https://github.com/SiteMills/sitemills-cli/releases/download/v1.0.38/sitemills-macos-arm64"
-      sha256 "2ab40702ec8482785f723b040d55948998a86ef5149beb648c5de98b01559504"
+      url "https://github.com/SiteMills/sitemills-cli/releases/download/v1.0.39/sitemills-macos-arm64"
+      sha256 "302ec8f46f6375a2f9f442d8cdc73c637d98f0895fe95516624e62b367a2208b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/SiteMills/sitemills-cli/releases/download/v1.0.38/sitemills-linux"
-      sha256 "aa5ae45c6bb2b2c5050fd6ba3e1f71189b60fe55813c6176908f45873e2c9180"
+      url "https://github.com/SiteMills/sitemills-cli/releases/download/v1.0.39/sitemills-linux"
+      sha256 "d948e5123e08d39b9446714893e1f0d93d3227fd86f235b9125c3128de29353c"
     end
   end
 
